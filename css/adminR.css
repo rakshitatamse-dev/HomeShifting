@@ -1,0 +1,107 @@
+/* Page background */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #e2d9f3, #f5ecff);
+  margin: 0;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Form container */
+.form-container {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(8px);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+}
+
+/* Title */
+.form-container h2 {
+  text-align: center;
+  color: #222;
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+/* Form group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+/* Labels */
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* Inputs */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="password"] {
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1.3px solid #bbb;
+  transition: border-color 0.3s ease;
+  width: 100%;
+}
+
+/* Focus effect */
+.form-group input:focus {
+  border-color: #5a47d1;
+  outline: none;
+  box-shadow: 0 0 8px rgba(90, 71, 209, 0.4);
+}
+
+/* Submit button */
+input[type="submit"] {
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  background: linear-gradient(to right, #5a47d1, #7b65e6);
+  border: none;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background: linear-gradient(to right, #4636a0, #5a47d1);
+}
+
+/* Centered link under form */
+.form-container p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+/* Link styling */
+.form-container a {
+  text-decoration: none;
+  color: #5a47d1;
+}
+
+.form-container a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  .form-container {
+    padding: 30px 20px;
+    max-width: 90%;
+  }
+}

@@ -1,0 +1,128 @@
+/* Reset & background */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #b9c6ff, #f3e7e9);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form container styling */
+.form-container {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  padding: 25px 30px;
+  width: 100%;
+  max-width: 360px; /* reduced width */
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Heading */
+h2 {
+  font-size: 20px; /* smaller font */
+  margin-bottom: 20px;
+  text-align: center;
+  color: #222;
+}
+
+/* Form group layout */
+.form-group {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Labels aligned left */
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Inputs and textarea styling */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px; /* smaller padding */
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1.2px solid #bbb;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Input focus styles */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #5a47d1;
+  outline: none;
+  box-shadow: 0 0 8px rgba(90, 71, 209, 0.4);
+}
+
+/* Submit button styling */
+input[type="submit"] {
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  background: linear-gradient(to right, #5a47d1, #7b65e6);
+  border: none;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background: linear-gradient(to right, #4636a0, #5a47d1);
+}
+
+/* Checkbox styling */
+.checkbox label {
+  font-size: 13px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+/* Login link */
+.login-link {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #6a5acd;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .form-container {
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+}

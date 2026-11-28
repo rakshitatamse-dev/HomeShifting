@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Razorpay Payment</title>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+    <h2>Pay with Razorpay</h2>
+    <form method="POST" action="payment.php">
+        <label for="order_id">User ID:</label>
+        <input type="text" name="order_id" required><br><br>
+
+        <label for="amount">Amount (in INR):</label>
+        <input type="number" name="amount" required><br><br>
+
+        <button type="submit">Pay Now</button>
+    </form>
+</body>
+</html>
